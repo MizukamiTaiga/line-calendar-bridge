@@ -1,0 +1,1 @@
+{"exec_url":"https://script.google.com/macros/s/YOUR_DEPLOYMENT_ID/exec","note":"読み取り側プログラム用の設定サンプル。実際の値に書き換えて、config.json として配置する（このファイル自体は公開リポジトリ用）","owner_user_id":"YOUR_LINE_USER_ID","read_api_key":"YOUR_READ_API_KEY"}
